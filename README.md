@@ -2,7 +2,7 @@
 
 ### Software engineering student, attending forward college
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=elias-dev-arch&label=Profile views&color=0e75b6&style=flat" alt="elias-dev-arch" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=ela-mu2&label=Profile views&color=0e75b6&style=flat" alt="ela-mu2" /> </p>
 
 - 🔭 I'm currently working on **Xiao Liu Ren (小六壬) web application & front-end projects.**
 
