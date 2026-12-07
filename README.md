@@ -1,6 +1,6 @@
 # ela-mu2
 
-> *物有本末，事有终始，知所先后，则近道矣。*
+> *「物有本末，事有终始， 知所先后， 则近道矣。」*
 
 ---
 
@@ -56,15 +56,15 @@ Algorithmic Thinking      █████████░░░░░░░  ongo
 
 ---
 
-## GitHub Statistics
+## GitHub
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ela-mu2&show_icons=true&theme=github_dark&hide_border=true&count_private=true&hide_title=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ela-mu2&layout=compact&theme=github_dark&hide_border=true&langs_count=6)
+[![GitHub Streak](https://streak-stats.demolab.com?user=ela-mu2&theme=github-dark-blue&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://github.com/ela-mu2)
 
 </div>
+
+> My public commit count is still small — I'm early in building a consistent practice. The numbers will grow.
 
 ---
 
